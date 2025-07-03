@@ -17,7 +17,6 @@ docker container 1s
 
 docker swarm init-advertise-addr=192.168.0.13
 
-I
 
 docker swarm join --token
 
